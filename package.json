@@ -1,0 +1,1 @@
+{"bin":{"memo":"./memo.mjs"},"description":"Token due-diligence memo agent — every figure links to its CoinGecko source. Superteam Earn Long Tail AI Agents track.","engines":{"node":">=22"},"license":"MIT","name":"coingecko-memo-agent","scripts":{"memo":"node memo.mjs","sample":"node memo.mjs solana --out samples/solana-memo.md"},"type":"module","version":"0.1.0"}
